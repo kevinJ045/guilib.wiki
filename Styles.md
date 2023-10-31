@@ -35,6 +35,7 @@ import "./styles.scss";
 ...
 new Text('Hello!', { class: 'title' });
 ```
+> Note: I advice you put all styles in the projectRoot/styles directory, since i might make something of it in the future.
 
 ## Tailwind support
 Starting from version 1.1.9 rayous has a support for tailwind, and when you do `npx rayous create` you will create a `tailwind.config.js` file in your project root. And to actually use tailwind, all you have to do is name a file that ends with `.tail.css` and it will build it as a tailwind css file.
