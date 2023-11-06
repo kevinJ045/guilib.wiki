@@ -5,9 +5,9 @@ A layout is also a simple component, here's an example:
 ```ts
 import { Component, Widget } from "rayous";
 export default class extends Component {
-	build({ page }: { page: Widget }){
-		return new Widget({ children: [ page ] });
-	}
+  build({ page }: { page: Widget }){
+    return new Widget({ children: [ page ] });
+  }
 }
 ```
 
